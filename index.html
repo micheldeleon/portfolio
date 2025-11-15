@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>mdr-dev.com | Michel Dele&oacute;n &ndash; IT Analyst &bull; Software Developer</title>
+  <meta name="description"
+    content="Portfolio for Michel DeLe&oacute;n, IT Analyst and Software Developer at mdr-dev.com focusing on Java, C#, React, Spring Boot, and secure systems." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap"
+    rel="stylesheet">
+  <script src="assets/js/tailwind-config.js"></script>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+
+<body class="bg-noir text-white font-grotesk">
+  <div class="relative isolate min-h-screen overflow-hidden">
+    <div class="hero-glow absolute inset-0 -z-10"></div>
+    <div class="grid-backdrop absolute inset-0 -z-10"></div>
+
+    <header class="fixed top-0 left-0 right-0 z-30 backdrop-blur bg-noir/85 border-b border-white/5">
+      <nav class="max-w-6xl mx-auto flex items-center justify-between px-6 py-4">
+        <a href="#hero" class="text-matrix font-semibold tracking-wider">mdr-dev.com</a>
+        <button id="menuToggle" class="sm:hidden text-white/80 focus:outline-none" aria-label="Open navigation">
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+            stroke="currentColor" class="w-6 h-6">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 5.25h16.5M3.75 12h16.5m-16.5 6.75h16.5" />
+          </svg>
+        </button>
+        <div id="navLinks" class="hidden sm:flex items-center gap-6 text-sm text-white/70">
+          <a href="#about" class="hover:text-matrix transition">About</a>
+          <a href="#skills" class="hover:text-matrix transition">Skills</a>
+          <a href="#projects" class="hover:text-matrix transition">Projects</a>
+          <a href="#experience" class="hover:text-matrix transition">Experience</a>
+          <a href="#contact" class="hover:text-matrix transition">Contact</a>
+        </div>
+      </nav>
+      <div id="mobileMenu" class="sm:hidden hidden border-t border-white/5 bg-noir/95">
+        <div class="px-6 py-4 flex flex-col gap-3 text-white/80 text-sm">
+          <a href="#about" class="hover:text-matrix transition">About</a>
+          <a href="#skills" class="hover:text-matrix transition">Skills</a>
+          <a href="#projects" class="hover:text-matrix transition">Projects</a>
+          <a href="#experience" class="hover:text-matrix transition">Experience</a>
+          <a href="#contact" class="hover:text-matrix transition">Contact</a>
+        </div>
+      </div>
+    </header>
+
+    <main class="max-w-6xl mx-auto px-6 pt-32 pb-20 space-y-24">
+      <section id="hero" class="relative grid gap-12 lg:grid-cols-[1.15fr_.85fr] items-center">
+        <div class="fade-section space-y-6">
+          <p class="eyebrow">Michel DeLe&oacute;n &ndash; IT Analyst &bull; Software Developer</p>
+          <h1 class="text-4xl md:text-5xl font-semibold leading-tight text-white">
+            The future is digital. We build it safer.
+          </h1>
+          <p id="typedText" class="text-white/70 text-lg md:text-xl typed-caret" aria-live="polite"></p>
+
+          <div class="flex flex-wrap gap-4">
+            <a href="#projects" class="btn btn-primary shadow-neon">Explore Projects</a>
+            <a href="#experience" class="btn btn-secondary">View Experience</a>
+          </div>
+        </div>
+        <div class="fade-section relative">
+          <div class="panel section-card">
+            <div class="absolute -top-10 -right-8 h-40 w-40 bg-matrix/30 rounded-full blur-3xl"></div>
+            <div class="live-log">
+              <span class="live-log__badge">Live log</span>
+              <div class="detail-grid">
+                <div><span>Focus</span><span>Spring Boot / React TypeScript</span></div>
+                <div><span>Strength</span><span>Secure systems + clean UX</span></div>
+                <div><span>Timezone</span><span>GMT-3 / Remote friendly</span></div>
+              </div>
+              <p class="text-white/60 text-sm font-mono">&gt; mdr-dev.com live &gt;&gt; Shipping security-first
+                experiences</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="fade-section space-y-8">
+        <div class="flex items-center justify-between">
+          <h2 class="text-3xl font-semibold">Profile</h2>
+          <span class="text-xs uppercase tracking-[0.4em] text-white/40">Resume snapshot</span>
+        </div>
+        <div class="grid gap-6 lg:grid-cols-3">
+          <article class="panel lg:col-span-2">
+            <h3 class="text-2xl font-semibold mb-4">About Michel</h3>
+            <p class="text-white/70 leading-relaxed">
+            I work to create solutions that make sense for people. More than tools or technology, I care about understanding problems, making things simple, and building experiences that create trust. I focus on clear results, honest communication, and real value. My goal is that anyone who works with me feels safe in every step and sees that ideas can become something useful, stable, and well-built.
+            </p>
+            <ul class="mt-6 space-y-2 text-white/70">
+              <li class="flex items-start gap-3"><span class="list-chip">Agile</span><span>Comfortable with Scrum and
+                  Kanban for academic and client work.</span></li>
+              <li class="flex items-start gap-3"><span class="list-chip">Security</span><span>Active interest in
+                  cybersecurity electives, Capture the Flag, and resilient architectures.</span></li>
+              <li class="flex items-start gap-3"><span class="list-chip">People</span><span>Experience supervising
+                  retail teams and guiding student collaborators.</span></li>
+            </ul>
+          </article>
+          <article class="panel" aria-label="Personal details">
+            <h3 class="text-xl font-semibold mb-4">Details</h3>
+            <div id="detailsList" class="detail-grid"></div>
+            <div class="mt-6 flex flex-col gap-3">
+              <a href="https://www.linkedin.com/in/micheldeleonrem" target="_blank" rel="noreferrer"
+                class="btn btn-secondary text-sm justify-center">LinkedIn</a>
+              <a href="https://github.com/micheldeleon" target="_blank" rel="noreferrer"
+                class="btn btn-secondary text-sm justify-center">GitHub</a>
+            </div>
+          </article>
+          <article class="panel lg:col-span-2" aria-label="Education">
+            <h3 class="text-xl font-semibold mb-4">Education</h3>
+            <ul id="educationList" class="space-y-4"></ul>
+          </article>
+          <article class="panel" aria-label="Languages and hobbies">
+            <div class="space-y-6">
+              <div>
+                <h3 class="text-xl font-semibold mb-3">Languages</h3>
+                <ul id="languagesList" class="space-y-2"></ul>
+              </div>
+              <div>
+                <h3 class="text-xl font-semibold mb-3">Hobbies</h3>
+                <ul id="hobbiesList" class="space-y-2"></ul>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="skills" class="fade-section">
+        <div class="flex items-center justify-between mb-8">
+          <h2 class="text-3xl font-semibold">Skills Matrix</h2>
+          <span class="text-xs uppercase tracking-[0.4em] text-white/40">Core stack</span>
+        </div>
+        <div id="skillsGrid" class="grid gap-5 md:grid-cols-2 lg:grid-cols-4"></div>
+      </section>
+      <section id="tech-carousel" class="fade-section" aria-label="Tech stack carousel">
+        <div class="flex items-center justify-between mb-8">
+          <h2 class="text-3xl font-semibold">Tech Radar</h2>
+          <span class="text-xs uppercase tracking-[0.4em] text-white/40">Always in rotation</span>
+        </div>
+        <div class="panel section-card tech-carousel" role="region" aria-live="polite">
+          <div id="techTrack" class="tech-track" role="list"></div>
+        </div>
+      </section>
+
+      <section id="projects" class="fade-section">
+        <div class="flex items-center justify-between mb-8">
+          <h2 class="text-3xl font-semibold">Projects</h2>
+          <span class="text-xs uppercase tracking-[0.4em] text-white/40">Hands-on builds</span>
+        </div>
+        <div id="projectsGrid" class="grid gap-8 md:grid-cols-2"></div>
+      </section>
+
+      <section id="experience" class="fade-section">
+        <div class="flex items-center justify-between mb-8">
+          <h2 class="text-3xl font-semibold">Experience Timeline</h2>
+          <span class="text-xs uppercase tracking-[0.4em] text-white/40">From retail to secure apps</span>
+        </div>
+        <div id="experienceTimeline" class="timeline-line space-y-8"></div>
+      </section>
+
+      <section id="contact" class="fade-section">
+        <div class="panel section-card bg-gradient-to-br from-cyber to-cyberLight/60">
+          <div class="flex flex-col gap-6 md:flex-row md:items-center md:justify-between">
+            <div>
+              <h2 class="text-3xl font-semibold mb-3">Let&rsquo;s build something resilient</h2>
+              <p class="text-white/70">Available for internships, freelance security-minded apps, and academic
+                collaborations.</p>
+            </div>
+            <div class="space-y-4 text-white/80">
+              <a href="mailto:micheldeleonrem@gmail.com"
+                class="btn btn-primary justify-center">micheldeleonrem@gmail.com</a>
+              <p class="text-sm text-white/60">Montevideo, Uruguay &middot; Available remote</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="border-t border-white/5 py-6 text-center text-white/40 text-sm">
+      &copy; <span id="year"></span> Michel Dele&oacute;n &middot; Built for mdr-dev.com
+    </footer>
+  </div>
+
+  <script src="assets/js/app.js"></script>
+</body>
+
+</html>

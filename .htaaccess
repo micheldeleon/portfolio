@@ -1,0 +1,21 @@
+# Forzar tipo MIME correcto para SVG
+AddType image/svg+xml svg
+AddType image/svg+xml svgz
+
+# Evitar que algunos servidores bloqueen SVG por seguridad
+<FilesMatch "\.(svg|svgz)$">
+  AddType image/svg+xml .svg
+  AddType image/svg+xml .svgz
+  Header set Content-Type "image/svg+xml"
+  Header always unset X-Content-Type-Options
+</FilesMatch>
+
+# Evitar que el servidor sirva SVG como descarga
+AddType image/svg+xml .svg
+AddType image/svg+xml .svgz
+
+# Permitir acceso a SVG desde cualquier lugar
+<IfModule mod_headers.c>
+  Header set Access-Control-Allow-Origin "*"
+  Header set Access-Control-Allow-Methods "GET, OPTIONS"
+</IfModule>
